@@ -1,0 +1,6 @@
+{
+  "name": "ProbLab",
+  "description": "Özkent Akbilek Fen Lisesi (TERRASTEEL) 4006 Bilim Fuarı etkileşimli olasılık laboratuvarı Android uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

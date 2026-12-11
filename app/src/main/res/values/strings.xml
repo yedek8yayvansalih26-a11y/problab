@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">ProbLab</string>
+    <string name="loading_lab">ProbLab yükleniyor…</string>
+    <string name="error_loading">Laboratuvar yüklenirken bir hata oluştu.</string>
+    <string name="retry">Yeniden Dene</string>
+    <string name="reload_page">Sayfayı Yenile</string>
+    <string name="print_job_name">ProbLab Deney Raporu</string>
+    <string name="csv_saved">CSV dosyası kaydedildi.</string>
+    <string name="csv_save_error">CSV dosyası kaydedilemedi.</string>
+    <string name="print_unavailable">Yazdırma servisi kullanılamıyor.</string>
+    <string name="offline_notice">Çevrimdışı mod: Grafikler için internet bağlantısı gerekir.</string>
+</resources>
